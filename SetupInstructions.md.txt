@@ -1,0 +1,12 @@
+Current JDK version in my machine is java 26.0.1
+
+public class Main {
+    public static void main(String[] args) {
+        System.out.print("Hello, World!");
+    }
+}
+
+
+The above is classic 'Hello World' program.
+'Main' is the name of the class, inside has 'main' which is the starting point to run a program.
+'System.out.print' is a method which is used to display message or values of a variable, that is placed inside the paranthesis. 
