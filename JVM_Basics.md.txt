@@ -1,0 +1,9 @@
+JDK - Java Development Kit
+JDK is component of java, which is necessary to run java program.JDK has compiler, debugger, which is used while executing the program.
+
+JRE - Java Runtime Environment
+JRE is inside JDK, and it is used to load and pull library files. From JRE, JDK will compile the program.
+
+JVM - Java Virutal Machine
+JVM is the main component of JDK. JVM will convert java code to bytecode, which will be stored in .class file. 
+JVM has three phases loading, linking and initialization and every programwill go through these three phases.
